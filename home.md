@@ -1,4 +1,3 @@
-Welcome to the gamebox wiki!
 
 > 说明：开放平台文档
 
